@@ -1,0 +1,6 @@
+@FirstMicroservice.Service_HostAddress = http://localhost:5052
+
+GET {{FirstMicroservice.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
